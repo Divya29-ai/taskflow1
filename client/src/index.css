@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme { --font-sans: "Lexend", system-ui, sans-serif; }
+@layer components {
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 focus:outline-2 focus:outline-teal-600; }
+  .btn { @apply rounded-lg bg-teal-700 px-4 py-2 font-medium text-white hover:bg-teal-800 cursor-pointer; }
+  .link { @apply text-sm text-slate-600 underline hover:text-teal-700 cursor-pointer; }
+}
+body { @apply bg-slate-100 text-slate-900; }
