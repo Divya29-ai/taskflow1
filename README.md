@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskFlow – Student Task Manager (MERN)
 
 ## Requirements
@@ -29,3 +30,6 @@ Open http://localhost:5173
 ## How it works
 React calls /api/... -> Vite forwards it to Express (port 5000) -> Mongoose reads or writes MongoDB.
 Passwords are hashed with bcrypt. Login returns a JWT, which the browser sends with each task request.
+=======
+# taskflow1
+>>>>>>> 96af878f80902e386dd752e3baa6f1bb6b60714a
